@@ -64,6 +64,24 @@
 </div>
 -->
 
+## 学术荣誉、兼职和国际国内合作
+
+<!--
+江苏省双创博士，江苏省中小型绿色动力装置工程实验室副秘书长，  
+, *Mathematics*， *Materials审稿
+-->
+
+中国材料研究学会疲劳分会理事。国家自然科学基金面上项目通讯评审人。《应用力学学报》首届青年编委，SCI期刊Metals（科协T2）客座编辑。首届“能动之星”。ICEEES2021技术委员会委员。Institute of Materials, Minerals and Mining（国际材料、矿物与采矿学会）会员。
+
+<!--
+QS世界大学排名声誉分函评人。
+-->
+
+为 *Tribology International*, *Materials & Design*, *International Journal of Fatigue*, *Materials Science & Engineering A*, *Wear*, *APL Materials*, *Journal of Materials Science*，*Theoretical and Applied Fracture Mechanics*, *Journal of Applied Physics*, *Chinese Journal of Aeronautics* ,  *Scientific Reports* , *Materials Characterization* , *航空学报* 等国内外期刊审稿。
+
+
+与牛津大学、清华大学、新加坡国立大学、英国伯明翰大学、德国马普所、中山大学、东南大学、重庆大学等国内外知名大学/机构有深入合作。可推荐出国交流/深造。
+
 <div align="center">
 <img src="https://i.loli.net/2020/12/18/j68sTEZSehbAoVf.gif" width ="90%" height ="90%" />
 </div>
@@ -224,26 +242,7 @@ Han, Q.-N., Hui-Ji Shi, Fretting fatigue crack formation in Ni-base single-cryst
 
 学生就业去向：601所扬州院、中科院工程热物理研究所、商发、一飞院、623所、606所、科学出版社、中兴、宇通客车等知名科研机构/企业，所指导学生均在毕业前拿到就业单位offer。
 
-## 学术荣誉、兼职和国际国内合作
 
-<!--
-江苏省双创博士，江苏省中小型绿色动力装置工程实验室副秘书长，  
-, *Mathematics*， *Materials审稿
--->
-
-中国材料研究学会疲劳分会理事。国家自然科学基金面上项目通讯评审人。《应用力学学报》首届青年编委，SCI期刊Metals（科协T2）客座编辑。首届“能动之星”。ICEEES2021技术委员会委员。Institute of Materials, Minerals and Mining（国际材料、矿物与采矿学会）会员。
-
-<!--
-QS世界大学排名声誉分函评人。
--->
-
-
-
-
-为 *Tribology International*, *Materials & Design*, *International Journal of Fatigue*, *Materials Science & Engineering A*, *Wear*, *APL Materials*, *Journal of Materials Science*，*Theoretical and Applied Fracture Mechanics*, *Journal of Applied Physics*, *Chinese Journal of Aeronautics* ,  *Scientific Reports* , *Materials Characterization* , *航空学报* 等国内外期刊审稿。
-
-
-与牛津大学、清华大学、新加坡国立大学、英国伯明翰大学、德国马普所、中山大学、东南大学、重庆大学等国内外知名大学/机构有深入合作。可推荐出国交流/深造。
 
 
 
