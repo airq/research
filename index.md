@@ -20,11 +20,13 @@
 </div>
 -->
 
-<!--
+
 <div align="center">
-<img src="https://raw.githubusercontent.com/airq/research/master/头像-small.jpg" width ="40%" height ="40%" />
+<img src="https://raw.githubusercontent.com/airq/research/master/img/small2.jpg" width ="40%" height ="40%" />
 </div>
--->
+
+
+
 
 **研究兴趣:**
 
