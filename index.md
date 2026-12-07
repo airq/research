@@ -125,7 +125,7 @@ QS世界大学排名声誉分函评人。
 
 ## 代表性文章/论著
 
-在 Acta Materialia （一区Top，IF=10.7）, International Journal of Plasticity （一区Top，IF=15.4）, International Journal of Fatigue（一区Top，IF=7）等刊物发表论文20余篇。所指导博士生、硕士生以一作发表International Journal of Fatigue等权威SCI期刊。
+在 Acta Materialia （一区Top，IF=10.7）, International Journal of Plasticity （一区Top，IF=15.4）, International Journal of Fatigue（一区Top，IF=7）等刊物发表论文20余篇。所指导博士生、硕士生以一作发表International Journal of Fatigue等权威SCI期刊。他引1100余次，近五年h因子=18。
 
 详细论文请见： [Research Gate](https://www.researchgate.net/profile/Qi_Nan_Han)
 
