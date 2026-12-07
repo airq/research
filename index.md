@@ -16,7 +16,7 @@
 
 
 <div align="center">
-<img src="https://hanqn.com/img/small3.jpg" width ="50%" height ="50%" />
+<img src="https://hanqn.com/img/small3.jpg" width ="40%" height ="40%" />
 </div>
 
 
