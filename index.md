@@ -14,16 +14,18 @@
 
 **韩琦男，博士，南京航空航天大学动力学院强度与振动工程系副教授，硕士生导师，南航“长空学者”（长空之星）。2013年获清华大学学士学位（力学），2018年获清华大学博士学位（固体力学，导师施惠基教授），曾在牛津大学Roger Reed院士课题组、新加坡国立大学做科学研究。**
 
-<!--
+
 <div align="center">
-<img src="https://hanqn.com/img/DrHAN.jpg" width ="50%" height ="50%" />
+<img src="https://hanqn.com/img/small2.jpg" width ="30%" height ="30%" />
 </div>
--->
 
 
+
+<!-- 
 <div align="center">
 <img src="https://raw.githubusercontent.com/airq/research/master/img/small2.jpg" width ="40%" height ="40%" />
-</div>
+</div> 
+-->
 
 
 
