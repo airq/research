@@ -252,7 +252,7 @@ Han, Q.-N., Hui-Ji Shi, Fretting fatigue crack formation in Ni-base single-cryst
 
 ## 其他作品
 
-下述原文链接建议在电脑打开（手机乱码）：
+下述原文链接建议在电脑打开（手机可能乱码）：
 
 《飞天逐梦》，韩琦男（水木清华杂志学生记者），《水木清华》2011年第4期（清华大学百年校庆纪念专刊）：  
 [https://www.tsinghua.org.cn/info/3079/29885.htm](https://www.tsinghua.org.cn/info/3079/29885.htm)
