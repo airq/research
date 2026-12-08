@@ -250,6 +250,19 @@ Han, Q.-N., Hui-Ji Shi, Fretting fatigue crack formation in Ni-base single-cryst
 
 与牛津大学、清华大学、新加坡国立大学、英国伯明翰大学、德国马普所、中山大学、东南大学、重庆大学等国内外知名大学/机构有深入合作。可推荐出国交流/深造。
 
+## 其他作品
+
+《飞天逐梦》，韩琦男（清华大学《水木清华》杂志学生记者），《水木清华》2011年第4期（清华大学百年校庆纪念专刊）：  
+[https://www.tsinghua.org.cn/info/3079/29885.htm](https://www.tsinghua.org.cn/info/3079/29885.htm)
+
+《西南联大》，黄婧（记者）、韩琦男（《水木清华》杂志学生记者），《水木清华》2011年第4期：  
+[https://www.tsinghua.org.cn/info/3068/29871.htm](https://www.tsinghua.org.cn/info/3068/29871.htm)
+
+《林徽因的大建筑师之路》，韩琦男（清华大学紫苑学会学生记者），《水木清华》2012年第9期：  
+[https://www.tsinghua.org.cn/info/3012/29733.htm](https://www.tsinghua.org.cn/info/3012/29733.htm)
+
+
+
 
 ## 联系方式
 
