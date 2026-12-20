@@ -76,7 +76,7 @@
 , *Mathematics*， *Materials审稿
 -->
 
-中国材料研究学会疲劳分会理事。国家自然科学基金面上、地区项目通讯评审人。《应用力学学报》首届青年编委，SCI期刊Metals（科协T2）客座编辑。首届“能动之星”。ICEEES2021技术委员会委员。Institute of Materials, Minerals and Mining（国际材料、矿物与采矿学会）会员。
+中国材料研究学会疲劳分会理事。中国航空学会动力分会发动机结构强度振动专业委员会委员。国家自然科学基金面上、地区项目通讯评审人。《应用力学学报》首届青年编委。SCI期刊Metals（科协T2）客座编辑。首届“能动之星”。ICEEES2021技术委员会委员。Institute of Materials, Minerals and Mining（国际材料、矿物与采矿学会）会员。
 
 <!--
 QS世界大学排名声誉分函评人。
