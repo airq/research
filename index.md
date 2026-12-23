@@ -168,6 +168,8 @@ Su, Y., Han, Q.-N., Zhang, C.-C., Shi, H.-J., Niu, L.-S., Deng, G.-J., & Rui, S.
 
 李昂，赵秋雨，韩琦男*，崔海涛，张宏建，徐颖，增材制造GH4169 高温合金微动疲劳性能及寿命预测研究，航空动力学报，2024.
 
+余宗艇，俞耀，韩琦男*，崔海涛，张宏建，徐颖，陈云天，基于神经网络的不同打印方向增材制造高温合金微动疲劳剩余使用寿命预测，航空动力学报，2025.
+
 Cui H, Han Q. Fatigue Damage Mechanism and Fatigue Life Prediction of Metallic Materials.  2023. (著作号ISBN978-3-0365-9890-1)
 
 
